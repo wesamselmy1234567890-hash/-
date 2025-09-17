@@ -1,0 +1,42 @@
+<!-- order.html -->
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>طلب هودي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>اطلب هودي من متجر Wesam</h1>
+
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <label>الاسم:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>رقم الهاتف / واتساب:</label><br>
+        <input type="text" name="phone" required><br><br>
+
+        <label>لون الهودي:</label><br>
+        <select name="hoodie">
+            <option value="احمر">أحمر</option>
+            <option value="اسود">أسود</option>
+            <option value="ابيض">أبيض</option>
+            <option value="ازرق">أزرق</option>
+            <option value="اخضر">أخضر</option>
+        </select><br><br>
+
+        <label>المقاس:</label><br>
+        <select name="size">
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+        </select><br><br>
+
+        <label>العنوان للتوصيل:</label><br>
+        <textarea name="address" rows="4" required></textarea><br><br>
+
+        <input type="submit" value="ارسال الطلب">
+    </form>
+</body>
+</html>

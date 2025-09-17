@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>متجر Wesam للهوديز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>متجر Wesam للهوديز</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="about.html">عن المتجر</a>
+            <a href="contact.html">تواصل معنا</a>
+            <a href="#" id="cart-btn">🛒 السلة (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="products">
+            <!-- منتج 1 -->
+            <div class="product">
+                <img src="images/hoodie_red.png" alt="هودي أحمر">
+                <h3>هودي Wesam أحمر</h3>
+                <p>السعر: $25</p>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+            <!-- منتج 2 -->
+            <div class="product">
+                <img src="images/hoodie_blue.png" alt="هودي أزرق">
+                <h3>هودي Wesam أزرق</h3>
+                <p>السعر: $25</p>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+            <!-- منتج 3 -->
+            <div class="product">
+                <img src="images/hoodie_green.png" alt="هودي أخضر">
+                <h3>هودي Wesam أخضر</h3>
+                <p>السعر: $25</p>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+            <!-- يمكنك إضافة المزيد بنفس الطريقة -->
+        </section>
+
+        <section id="cart" class="cart hidden">
+            <h2>سلتك</h2>
+            <ul id="cart-items"></ul>
+            <p>المجموع: $<span id="cart-total">0</span></p>
+            <button id="clear-cart">تفريغ السلة</button>
+            <a href="order.html" class="btn-order">اطلب الآن</a>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
